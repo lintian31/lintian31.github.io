@@ -9,7 +9,7 @@
     
     <title>
         
-            标签: Linux |
+            标签: linux |
         
         Flowww&#39;s blog
     </title>
@@ -44,12 +44,74 @@
 
 
 <body>
-<div class="progress-bar-container">
-    
+.progress-bar-container {
+  position fixed
+  top 0
+  left 0
+  z-index $z-index-9
+  width 100%
 
-    
-</div>
+  if (hexo-config('pjax') && hexo-config('pjax.enable') == true) {
 
+    .pjax-progress-bar {
+      position absolute
+      top 0
+      left 0
+      z-index $z-index-8
+      width 0
+      height 2px
+      background var(--pjax-progress-bar-color)
+      visibility hidden
+      opacity 0
+      transition-t("width, opacity", "0, 0", "0.1, 0.1", "linear")
+
+
+      &.show {
+        visibility visible
+        opacity 1
+      }
+    }
+
+
+    .pjax-progress-icon {
+      position absolute
+      top 0.4rem
+      right 0.3rem
+      z-index $z-index-8
+      color var(--text-color-3)
+      font-size 1.1rem
+      visibility hidden
+
+      +keep-tablet() {
+        top 0.3rem
+        right 0.2rem
+        font-size 1rem
+      }
+
+      &.show {
+        visibility visible
+      }
+    }
+  }
+
+  if (hexo-config('scroll') && hexo-config('scroll.progress_bar') == true) {
+    .scroll-progress-bar {
+      position absolute
+      top 0
+      left 0
+      z-index $z-index-7
+      width 0
+      height var(--header-scroll-progress-bar-height)
+      background var(--primary-color)
+      visibility hidden
+      transition-t("width", "0", "0.1", "linear")
+
+      &.hide {
+        display none !important
+      }
+    }
+  }
+}
 
 
 <main class="page-container border-box">
@@ -184,27 +246,11 @@
 
                     <div class="fade-in-down-animation">
     <div class="tag-container border-box">
-        <div class="tag-name"><i class="fas fa-hashtag"></i>&nbsp;Linux
+        <div class="tag-name"><i class="fas fa-hashtag"></i>&nbsp;linux
         </div>
         <div class="tag-post-list">
             
 <div class="archive-list-container border-box">
-    
-        <section class="archive-item border-box">
-            <div class="archive-item-header border-box">
-                <span class="archive-year">2025</span>
-            </div>
-            <ul class="archive-item-body border-box">
-                
-                    <li class="post-item border-box">
-                        <span class="post-date border-box">01-12</span>
-                        <a class="post-title border-box text-ellipsis"
-                           href="/2025/01/12/htb-EscapeTwo/"
-                        >htb-EscapeTwo</a>
-                    </li>
-                
-            </ul>
-        </section>
     
         <section class="archive-item border-box">
             <div class="archive-item-header border-box">
@@ -213,24 +259,73 @@
             <ul class="archive-item-body border-box">
                 
                     <li class="post-item border-box">
-                        <span class="post-date border-box">12-29</span>
+                        <span class="post-date border-box">09-24</span>
                         <a class="post-title border-box text-ellipsis"
-                           href="/2024/12/29/htb-Trickster%E7%AC%94%E8%AE%B0/"
-                        >htb-Trickster笔记</a>
+                           href="/2024/09/24/htb-RedPanda%E5%A4%8D%E7%9B%98/"
+                        >htb RedPanda复盘</a>
                     </li>
                 
                     <li class="post-item border-box">
-                        <span class="post-date border-box">12-25</span>
+                        <span class="post-date border-box">09-13</span>
                         <a class="post-title border-box text-ellipsis"
-                           href="/2024/12/25/htb-UnderPass%E7%AC%94%E8%AE%B0/"
-                        >htb-UnderPass笔记</a>
+                           href="/2024/09/13/htb-Shoppy%E5%A4%8D%E7%9B%98/"
+                        >htb Shoppy复盘</a>
                     </li>
                 
                     <li class="post-item border-box">
-                        <span class="post-date border-box">12-20</span>
+                        <span class="post-date border-box">09-13</span>
                         <a class="post-title border-box text-ellipsis"
-                           href="/2024/12/20/htb-Heal%E7%AC%94%E8%AE%B0/"
-                        >htb-Heal笔记</a>
+                           href="/2024/09/13/htb-previse%E5%A4%8D%E7%9B%98/"
+                        >htb previse复盘</a>
+                    </li>
+                
+                    <li class="post-item border-box">
+                        <span class="post-date border-box">09-11</span>
+                        <a class="post-title border-box text-ellipsis"
+                           href="/2024/09/11/htb-OpenSource%E5%A4%8D%E7%9B%98/"
+                        >htb OpenSource复盘</a>
+                    </li>
+                
+                    <li class="post-item border-box">
+                        <span class="post-date border-box">04-05</span>
+                        <a class="post-title border-box text-ellipsis"
+                           href="/2024/04/05/htb-bizness%E5%A4%8D%E7%9B%98/"
+                        >htb bizness复盘</a>
+                    </li>
+                
+                    <li class="post-item border-box">
+                        <span class="post-date border-box">04-05</span>
+                        <a class="post-title border-box text-ellipsis"
+                           href="/2024/04/05/hackmyvm-influencer%E5%A4%8D%E7%9B%98/"
+                        >hackmyvm influencer复盘</a>
+                    </li>
+                
+                    <li class="post-item border-box">
+                        <span class="post-date border-box">04-05</span>
+                        <a class="post-title border-box text-ellipsis"
+                           href="/2024/04/05/htb-headless%E5%A4%8D%E7%9B%98/"
+                        >htb headless复盘</a>
+                    </li>
+                
+                    <li class="post-item border-box">
+                        <span class="post-date border-box">03-22</span>
+                        <a class="post-title border-box text-ellipsis"
+                           href="/2024/03/22/hackmyvm-wave%E5%A4%8D%E7%9B%98/"
+                        >hackmyvm wave复盘</a>
+                    </li>
+                
+                    <li class="post-item border-box">
+                        <span class="post-date border-box">03-22</span>
+                        <a class="post-title border-box text-ellipsis"
+                           href="/2024/03/22/hackmyvm-pam%E5%A4%8D%E7%9B%98/"
+                        >hackmyvm pam复盘</a>
+                    </li>
+                
+                    <li class="post-item border-box">
+                        <span class="post-date border-box">03-21</span>
+                        <a class="post-title border-box text-ellipsis"
+                           href="/2024/03/21/hackmyvm%E5%A4%8D%E7%9B%98%E5%90%88%E9%9B%862/"
+                        >hackmyvm 思路复盘2</a>
                     </li>
                 
             </ul>
@@ -241,6 +336,31 @@
         </div>
     </div>
     
+    <div class="paginator border-box flex-center">
+        <div class="btn-wrap">
+            <a class="jump-btn"
+               href="/"
+            ><i class="fa-solid fa-chevron-left"></i></a>
+        </div>
+
+
+        <div class="page-number-box border-box flex-center">
+            <input class="page-number-input border-box base-color-size"
+                   type="number"
+                   value="1"
+                   min="1"
+                   max="2"
+            ><span class="delimiter base-color-size">/</span><span class="base-color-size">2</span>
+        </div>
+
+
+        <div class="btn-wrap allowed">
+            <a class="jump-btn"
+               href="/tags/linux/page/2/"
+            ><i class="fa-solid fa-chevron-right"></i></a>
+        </div>
+    </div>
+
 
 
 
@@ -291,142 +411,6 @@
     <!-- side tools -->
     <div class="side-tools">
         <div class="side-tools-container border-box ">
-    <ul class="side-tools-list side-tools-show-handle border-box">
-        <li class="tools-item tool-font-adjust-plus flex-center">
-            <i class="fas fa-search-plus"></i>
-        </li>
-
-        <li class="tools-item tool-font-adjust-minus flex-center">
-            <i class="fas fa-search-minus"></i>
-        </li>
-
-        <li class="tools-item tool-toggle-theme-mode flex-center">
-            <i class="fas fa-moon"></i>
-        </li>
-
-        <!-- rss -->
-        
-
-        <li class="tools-item tool-scroll-to-bottom flex-center">
-            <i class="fas fa-arrow-down"></i>
-        </li>
-    </ul>
-
-    <ul class="exposed-tools-list border-box">
-        
-
-        
-
-        <li class="tools-item tool-toggle-show flex-center">
-            <i class="fas fa-cog fa-spin"></i>
-        </li>
-
-        <li class="tools-item tool-scroll-to-top flex-center show-arrow">
-            <i class="arrow fas fa-arrow-up"></i>
-            <span class="percent"></span>
-        </li>
-    </ul>
-</div>
-
-    </div>
-
-    <!-- image mask -->
-    <div class="zoom-in-image-mask">
-    <img class="zoom-in-image">
-</div>
-
-
-    <!-- local search -->
-    
-        <div class="search-pop-overlay">
-    <div class="popup search-popup">
-        <div class="search-header">
-          <span class="search-input-field-pre">
-            <i class="fas fa-keyboard"></i>
-          </span>
-            <div class="search-input-container">
-                <input autocomplete="off"
-                       autocorrect="off"
-                       autocapitalize="off"
-                       placeholder="搜索..."
-                       spellcheck="false"
-                       type="search"
-                       class="search-input"
-                >
-            </div>
-            <span class="close-popup-btn">
-                <i class="fas fa-times"></i>
-            </span>
-        </div>
-        <div id="search-result">
-            <div id="no-result">
-                <i class="fas fa-spinner fa-pulse fa-5x fa-fw"></i>
-            </div>
-        </div>
-    </div>
-</div>
-
-    
-
-    <!-- tablet toc -->
-    
-</main>
-
-
-
-<!-- common -->
-
-<script src="/js/utils.js"></script>
-
-<script src="/js/header-shrink.js"></script>
-
-<script src="/js/back2top.js"></script>
-
-<script src="/js/toggle-theme.js"></script>
-
-<script src="/js/code-block.js"></script>
-
-<script src="/js/main.js"></script>
-
-<script src="/js/libs/anime.min.js"></script>
-
-
-<!-- local-search -->
-
-    
-<script src="/js/local-search.js"></script>
-
-
-
-<!-- lazyload -->
-
-
-<div class="">
-    
-
-    <!-- categories page -->
-    
-
-    <!-- links page -->
-    
-
-    <!-- photos page -->
-    
-
-    <!-- tools page -->
-    
-</div>
-
-<!-- mermaid -->
-
-
-<!-- pjax -->
-
-
-
-</body>
-</html>
-er-box ">
     <ul class="side-tools-list side-tools-show-handle border-box">
         <li class="tools-item tool-font-adjust-plus flex-center">
             <i class="fas fa-search-plus"></i>

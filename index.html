@@ -42,12 +42,74 @@
 
 
 <body>
-<div class="progress-bar-container">
-    
+.progress-bar-container {
+  position fixed
+  top 0
+  left 0
+  z-index $z-index-9
+  width 100%
 
-    
-</div>
+  if (hexo-config('pjax') && hexo-config('pjax.enable') == true) {
 
+    .pjax-progress-bar {
+      position absolute
+      top 0
+      left 0
+      z-index $z-index-8
+      width 0
+      height 2px
+      background var(--pjax-progress-bar-color)
+      visibility hidden
+      opacity 0
+      transition-t("width, opacity", "0, 0", "0.1, 0.1", "linear")
+
+
+      &.show {
+        visibility visible
+        opacity 1
+      }
+    }
+
+
+    .pjax-progress-icon {
+      position absolute
+      top 0.4rem
+      right 0.3rem
+      z-index $z-index-8
+      color var(--text-color-3)
+      font-size 1.1rem
+      visibility hidden
+
+      +keep-tablet() {
+        top 0.3rem
+        right 0.2rem
+        font-size 1rem
+      }
+
+      &.show {
+        visibility visible
+      }
+    }
+  }
+
+  if (hexo-config('scroll') && hexo-config('scroll.progress_bar') == true) {
+    .scroll-progress-bar {
+      position absolute
+      top 0
+      left 0
+      z-index $z-index-7
+      width 0
+      height var(--header-scroll-progress-bar-height)
+      background var(--primary-color)
+      visibility hidden
+      transition-t("width", "0", "0.1", "linear")
+
+      &.hide {
+        display none !important
+      }
+    }
+  }
+}
 
 
 <main class="page-container border-box">
@@ -282,9 +344,9 @@
 
                     <div class="home-post-content keep-markdown-body">
                         
-                            我agent基础不是很扎实，但是想把这个项目了解深一些，所以不知道要怎么记录比较好，断断续续记录中。
-项目地址：https://github.com/bytedance/deer-flow
-刷到一个agent项目推荐，其中符合harness agen...
+                            项目地址：https://github.com/bytedance/deer-flow
+刷到一个agent项目推荐，其中符合harness agent概念，涉及沙箱、web search、subagent这些要素，于是希望深入源码探索
+一般学习步骤直...
                         
                     </div>
 
@@ -295,8 +357,8 @@
         
             <span class="meta-info-item border-box">
                 <i class="icon fa-solid fa-history"></i>&nbsp;<span class="home-post-history"
-                                                                                data-updated="Mon Apr 06 2026 19:48:47 GMT+0800"
-                >2026-04-06 19:48:47</span>
+                                                                                data-updated="Mon Apr 06 2026 19:55:41 GMT+0800"
+                >2026-04-06 19:55:41</span>
             </span>
         
 

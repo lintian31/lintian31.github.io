@@ -6413,10 +6413,10 @@
   <entry>
     <title>项目Deer-flow的学习（缓慢记录中）</title>
     <url>/2026/03/21/%E9%A1%B9%E7%9B%AEDeer-flow%E7%9A%84%E5%AD%A6%E4%B9%A0/</url>
-    <content><![CDATA[<p><strong>我agent基础不是很扎实，但是想把这个项目了解深一些，所以不知道要怎么记录比较好，断断续续记录中。</strong></p>
-<p>项目地址：<a class="link"   href="https://github.com/bytedance/deer-flow" >https://github.com/bytedance/deer-flow<i class="fas fa-external-link-alt"></i></a></p>
+    <content><![CDATA[<p>项目地址：<a class="link"   href="https://github.com/bytedance/deer-flow" >https://github.com/bytedance/deer-flow<i class="fas fa-external-link-alt"></i></a></p>
 <p>刷到一个agent项目推荐，其中符合harness agent概念，涉及沙箱、web search、subagent这些要素，于是希望深入源码探索</p>
 <p>一般学习步骤直接用code agent给我拆解项目结构，然后再去“抄”一遍具体的代码。最近意识到自己的学习摄入率降低，没有笔记输出，坏习惯出现，为了及时矫正，开了一个新博客做记录，还不确定会写到什么程度，也许只是一些很浅的内容，但是有记录总比没有好。</p>
+<p><strong>我agent基础不是很扎实，但是想把这个项目了解深一些，所以没办法一口气全部写完，断断续续记录中。</strong></p>
 <h4 id="带着问题学习"><a href="#带着问题学习" class="headerlink" title="带着问题学习"></a>带着问题学习</h4><p>其实这个项目里面有一个CLAUDE.md文件把这个项目结构解释的很清楚，以下是我对学习一个agent项目一开始会想到的问题：</p>
 <ul>
 <li>subagent和主agent是用到什么胶水粘合起来的</li>

@@ -9,7 +9,7 @@
     
     <title>
         
-            标签: windows |
+            标签: Windows |
         
         Flowww&#39;s blog
     </title>
@@ -44,12 +44,74 @@
 
 
 <body>
-<div class="progress-bar-container">
-    
+.progress-bar-container {
+  position fixed
+  top 0
+  left 0
+  z-index $z-index-9
+  width 100%
 
-    
-</div>
+  if (hexo-config('pjax') && hexo-config('pjax.enable') == true) {
 
+    .pjax-progress-bar {
+      position absolute
+      top 0
+      left 0
+      z-index $z-index-8
+      width 0
+      height 2px
+      background var(--pjax-progress-bar-color)
+      visibility hidden
+      opacity 0
+      transition-t("width, opacity", "0, 0", "0.1, 0.1", "linear")
+
+
+      &.show {
+        visibility visible
+        opacity 1
+      }
+    }
+
+
+    .pjax-progress-icon {
+      position absolute
+      top 0.4rem
+      right 0.3rem
+      z-index $z-index-8
+      color var(--text-color-3)
+      font-size 1.1rem
+      visibility hidden
+
+      +keep-tablet() {
+        top 0.3rem
+        right 0.2rem
+        font-size 1rem
+      }
+
+      &.show {
+        visibility visible
+      }
+    }
+  }
+
+  if (hexo-config('scroll') && hexo-config('scroll.progress_bar') == true) {
+    .scroll-progress-bar {
+      position absolute
+      top 0
+      left 0
+      z-index $z-index-7
+      width 0
+      height var(--header-scroll-progress-bar-height)
+      background var(--primary-color)
+      visibility hidden
+      transition-t("width", "0", "0.1", "linear")
+
+      &.hide {
+        display none !important
+      }
+    }
+  }
+}
 
 
 <main class="page-container border-box">
@@ -184,7 +246,7 @@
 
                     <div class="fade-in-down-animation">
     <div class="tag-container border-box">
-        <div class="tag-name"><i class="fas fa-hashtag"></i>&nbsp;windows
+        <div class="tag-name"><i class="fas fa-hashtag"></i>&nbsp;Windows
         </div>
         <div class="tag-post-list">
             
@@ -197,38 +259,10 @@
             <ul class="archive-item-body border-box">
                 
                     <li class="post-item border-box">
-                        <span class="post-date border-box">04-10</span>
+                        <span class="post-date border-box">12-28</span>
                         <a class="post-title border-box text-ellipsis"
-                           href="/2024/04/10/htb-driver%E5%A4%8D%E7%9B%98/"
-                        >htb driver复盘</a>
-                    </li>
-                
-                    <li class="post-item border-box">
-                        <span class="post-date border-box">04-09</span>
-                        <a class="post-title border-box text-ellipsis"
-                           href="/2024/04/09/htb-return%E5%A4%8D%E7%9B%98/"
-                        >htb return复盘</a>
-                    </li>
-                
-                    <li class="post-item border-box">
-                        <span class="post-date border-box">04-09</span>
-                        <a class="post-title border-box text-ellipsis"
-                           href="/2024/04/09/htb-Sauna%E5%A4%8D%E7%9B%98/"
-                        >htb Sauna复盘</a>
-                    </li>
-                
-                    <li class="post-item border-box">
-                        <span class="post-date border-box">04-08</span>
-                        <a class="post-title border-box text-ellipsis"
-                           href="/2024/04/08/htb-Timelapse%E5%A4%8D%E7%9B%98/"
-                        >htb Timelapse复盘</a>
-                    </li>
-                
-                    <li class="post-item border-box">
-                        <span class="post-date border-box">04-08</span>
-                        <a class="post-title border-box text-ellipsis"
-                           href="/2024/04/08/htb-remote%E5%A4%8D%E7%9B%98/"
-                        >htb remote复盘</a>
+                           href="/2024/12/28/htb-infiltrator-user%E7%AC%94%E8%AE%B0/"
+                        >htb-infiltrator-user笔记</a>
                     </li>
                 
             </ul>
@@ -340,6 +374,91 @@
     <div class="popup search-popup">
         <div class="search-header">
           <span class="search-input-field-pre">
+            <i class="fas fa-keyboard"></i>
+          </span>
+            <div class="search-input-container">
+                <input autocomplete="off"
+                       autocorrect="off"
+                       autocapitalize="off"
+                       placeholder="搜索..."
+                       spellcheck="false"
+                       type="search"
+                       class="search-input"
+                >
+            </div>
+            <span class="close-popup-btn">
+                <i class="fas fa-times"></i>
+            </span>
+        </div>
+        <div id="search-result">
+            <div id="no-result">
+                <i class="fas fa-spinner fa-pulse fa-5x fa-fw"></i>
+            </div>
+        </div>
+    </div>
+</div>
+
+    
+
+    <!-- tablet toc -->
+    
+</main>
+
+
+
+<!-- common -->
+
+<script src="/js/utils.js"></script>
+
+<script src="/js/header-shrink.js"></script>
+
+<script src="/js/back2top.js"></script>
+
+<script src="/js/toggle-theme.js"></script>
+
+<script src="/js/code-block.js"></script>
+
+<script src="/js/main.js"></script>
+
+<script src="/js/libs/anime.min.js"></script>
+
+
+<!-- local-search -->
+
+    
+<script src="/js/local-search.js"></script>
+
+
+
+<!-- lazyload -->
+
+
+<div class="">
+    
+
+    <!-- categories page -->
+    
+
+    <!-- links page -->
+    
+
+    <!-- photos page -->
+    
+
+    <!-- tools page -->
+    
+</div>
+
+<!-- mermaid -->
+
+
+<!-- pjax -->
+
+
+
+</body>
+</html>
+ut-field-pre">
             <i class="fas fa-keyboard"></i>
           </span>
             <div class="search-input-container">

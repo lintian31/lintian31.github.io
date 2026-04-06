@@ -44,12 +44,74 @@
 
 
 <body>
-<div class="progress-bar-container">
-    
+.progress-bar-container {
+  position fixed
+  top 0
+  left 0
+  z-index $z-index-9
+  width 100%
 
-    
-</div>
+  if (hexo-config('pjax') && hexo-config('pjax.enable') == true) {
 
+    .pjax-progress-bar {
+      position absolute
+      top 0
+      left 0
+      z-index $z-index-8
+      width 0
+      height 2px
+      background var(--pjax-progress-bar-color)
+      visibility hidden
+      opacity 0
+      transition-t("width, opacity", "0, 0", "0.1, 0.1", "linear")
+
+
+      &.show {
+        visibility visible
+        opacity 1
+      }
+    }
+
+
+    .pjax-progress-icon {
+      position absolute
+      top 0.4rem
+      right 0.3rem
+      z-index $z-index-8
+      color var(--text-color-3)
+      font-size 1.1rem
+      visibility hidden
+
+      +keep-tablet() {
+        top 0.3rem
+        right 0.2rem
+        font-size 1rem
+      }
+
+      &.show {
+        visibility visible
+      }
+    }
+  }
+
+  if (hexo-config('scroll') && hexo-config('scroll.progress_bar') == true) {
+    .scroll-progress-bar {
+      position absolute
+      top 0
+      left 0
+      z-index $z-index-7
+      width 0
+      height var(--header-scroll-progress-bar-height)
+      background var(--primary-color)
+      visibility hidden
+      transition-t("width", "0", "0.1", "linear")
+
+      &.hide {
+        display none !important
+      }
+    }
+  }
+}
 
 
 <main class="page-container border-box">
@@ -204,8 +266,8 @@
             <!-- page content -->
             <div class="page-content border-box keep-markdown-body ">
                 
-                    <h5 id="关于我"><a href="#关于我" class="headerlink" title="关于我"></a>关于我</h5><p>网安专业即将毕业，近期热情AI和安全领域；）</p>
-<p>“即使知道现在生活不会太差，还是想再往上拼一拼”</p>
+                    <h5 id="关于我"><a href="#关于我" class="headerlink" title="关于我"></a>关于我</h5><p>网安专业即将毕业，近期热情于AI和安全领域；）</p>
+<p>“往上拼一拼”</p>
 <h5 id="说明"><a href="#说明" class="headerlink" title="说明"></a>说明</h5><p>建立博客是为了记录自己的学习，有些复盘不会写的很详细，主要是记录思路和一些知识点，文章有些不对的地方敬请找我指正，一些思路是从其他师傅那学来的，如果觉得有冒犯请<a href="1771289423@qq.com">联系我</a>删除🫡🫡。</p>
 <p>希望可以多交流，大家一起成长。🙌</p>
 <p>✍️博客目前还在一点一点完善。</p>
