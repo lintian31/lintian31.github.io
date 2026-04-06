@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <meta name="keywords" content="Hexo Theme Keep">
+    <meta name="description" content="请屏蔽失望吧。">
+    <meta name="author" content="Flow">
+    
+    <title>
+        
+            项目Deer-flow的学习（缓慢记录中） |
+        
+        Flowww&#39;s blog
+    </title>
+    
+<link rel="stylesheet" href="/css/style.css">
+
+    
+        <link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/lintian31/blog-image/blog-image/aaa.png">
+    
+    
+<link rel="stylesheet" href="/font/css/fontawesome.min.css">
+
+    
+<link rel="stylesheet" href="/font/css/regular.min.css">
+
+    
+<link rel="stylesheet" href="/font/css/solid.min.css">
+
+    
+<link rel="stylesheet" href="/font/css/brands.min.css">
+
+    
+    <script class="keep-theme-configurations">
+    const KEEP = window.KEEP || {}
+    KEEP.hexo_config = {"hostname":"example.com","root":"/","language":"zh-CN","path":"search.xml"}
+    KEEP.theme_config = {"base_info":{"primary_color":"#0066cc","title":"Flowww's blog","author":"Flow","avatar":"https://cdn.jsdelivr.net/gh/lintian31/blog-image/blog-image/aaa.png","logo":"https://cdn.jsdelivr.net/gh/lintian31/blog-image/blog-image/aaa.png","favicon":"https://cdn.jsdelivr.net/gh/lintian31/blog-image/blog-image/aaa.png"},"menu":{"home":"/","archives":"/archives","tags":"/tags","about":"/about"},"first_screen":{"enable":true,"background_img":"https://cdn.jsdelivr.net/gh/lintian31/blog-image/blog-image/20250112172909.png","background_img_dark":"/images/bg.svg","description":"请屏蔽失望。","hitokoto":false},"social_contact":{"enable":true,"links":{"github":"https://github.com/lintian31","weixin":null,"qq":null,"weibo":null,"zhihu":null,"twitter":null,"x":null,"facebook":null,"email":"1771289423@qq.com"}},"scroll":{"progress_bar":false,"percent":false,"hide_header":true},"home":{"announcement":null,"category":false,"tag":true,"post_datetime":"updated"},"post":{"author_badge":{"enable":false,"level_badge":true,"custom_badge":["One","Two","Three"]},"word_count":{"wordcount":true,"min2read":false},"datetime_format":"YYYY-MM-DD","copyright_info":false,"share":false,"reward":{"enable":false,"img_link":null,"text":null}},"code_block":{"tools":{"enable":true,"style":"default"},"highlight_theme":"default"},"toc":{"enable":true,"number":true,"expand_all":false,"init_open":true,"layout":"right"},"website_count":{"busuanzi_count":{"enable":true,"site_uv":false,"site_pv":false,"page_pv":true}},"search":{"path":"search.json","field":"post","content":true,"format":"striptags"},"local_search":{"enable":true,"preload":true},"comment":{"enable":true,"use":"valine","valine":{"appid":"E3FHp0QEVFhY7p13mQXePdYC-gzGzoHsz","appkey":"hJxnDaGeKNxkzn9GLQS6pJD4","placeholder":"留下你的评论～","recordIP":true,"avatar":"robohash","avatar_cdn":"https://cravatar.cn/avatar/"},"gitalk":{"github_id":null,"github_admins":null,"repository":null,"client_id":null,"client_secret":null,"proxy":null},"twikoo":{"env_id":null,"region":null,"version":"1.6.21"},"waline":{"server_url":null,"reaction":false,"version":2},"giscus":{"repo":null,"repo_id":null,"category":"Announcements","category_id":null,"reactions_enabled":false},"artalk":{"server":null},"disqus":{"shortname":null}},"rss":{"enable":false},"lazyload":{"enable":false},"cdn":{"enable":false,"provider":"cdnjs"},"pjax":{"enable":false},"footer":{"since":2020,"word_count":false,"icp":{"enable":false,"record_code":null,"url":"https://beian.miit.gov.cn"},"site_deploy":{"enable":false,"provider":"github","url":null},"shields_style":{"enable":false,"custom":[{"link_url":null,"img_url":null}]}},"inject":{"enable":false,"css":[null],"js":[null]},"root":"","source_data":{},"version":"4.1.0"}
+    KEEP.language_ago = {"second":"%s 秒前","minute":"%s 分钟前","hour":"%s 小时前","day":"%s 天前","week":"%s 周前","month":"%s 个月前","year":"%s 年前"}
+    KEEP.language_code_block = {"copy":"复制代码","copied":"已复制","fold":"折叠代码块","folded":"已折叠"}
+    KEEP.language_copy_copyright = {"copy":"复制版权信息","copied":"已复制","title":"原文标题","author":"原文作者","link":"原文链接"}
+  </script>
+<meta name="generator" content="Hexo 7.1.1"></head>
+
+
+<body>
+<div class="progress-bar-container">
+    
+
+    
+</div>
+
+
+
+<main class="page-container border-box">
+    <!-- home first screen  -->
+    
+
+    <!-- page content -->
+    <div class="page-main-content border-box">
+        <div class="page-main-content-top">
+            
+<header class="header-wrapper">
+
+    <div class="border-box header-content">
+        <div class="left border-box">
+            
+                <a class="logo-image border-box" href="/">
+                    <img src="https://cdn.jsdelivr.net/gh/lintian31/blog-image/blog-image/aaa.png">
+                </a>
+            
+            <a class="site-name border-box" href="/">
+               Flowww&#39;s blog
+            </a>
+        </div>
+
+        <div class="right border-box">
+            <div class="pc">
+                <ul class="menu-list">
+                    
+                        
+                        <li class="menu-item">
+                            <a class=""
+                               href="/"
+                            >
+                                
+                                首页
+                            </a>
+                        </li>
+                    
+                        
+                        <li class="menu-item">
+                            <a class=""
+                               href="/archives"
+                            >
+                                
+                                归档
+                            </a>
+                        </li>
+                    
+                        
+                        <li class="menu-item">
+                            <a class=""
+                               href="/tags"
+                            >
+                                
+                                标签
+                            </a>
+                        </li>
+                    
+                        
+                        <li class="menu-item">
+                            <a class=""
+                               href="/about"
+                            >
+                                
+                                关于
+                            </a>
+                        </li>
+                    
+                    
+                        <li class="menu-item search search-popup-trigger">
+                            <i class="fas search fa-search"></i>
+                        </li>
+                    
+                </ul>
+            </div>
+            <div class="mobile">
+                
+                    <div class="icon-item search search-popup-trigger"><i class="fas fa-search"></i></div>
+                
+                <div class="icon-item menu-bar">
+                    <div class="menu-bar-middle"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="header-drawer">
+        <ul class="drawer-menu-list">
+            
+                
+                <li class="drawer-menu-item flex-center">
+                    <a class=""
+                       href="/"
+                    >首页</a>
+                </li>
+            
+                
+                <li class="drawer-menu-item flex-center">
+                    <a class=""
+                       href="/archives"
+                    >归档</a>
+                </li>
+            
+                
+                <li class="drawer-menu-item flex-center">
+                    <a class=""
+                       href="/tags"
+                    >标签</a>
+                </li>
+            
+                
+                <li class="drawer-menu-item flex-center">
+                    <a class=""
+                       href="/about"
+                    >关于</a>
+                </li>
+            
+        </ul>
+    </div>
+
+    <div class="window-mask"></div>
+
+</header>
+
+
+        </div>
+
+        <div class="page-main-content-middle border-box">
+
+            <div class="main-content border-box">
+                
+
+                    
+<div class="fade-in-down-animation">
+    <div class="post-page-container border-box">
+        <div class="post-content-container border-box">
+            
+
+            <div class="post-content-bottom border-box">
+                
+                    <div class="post-title">
+                        项目Deer-flow的学习（缓慢记录中）
+                    </div>
+                
+
+                
+                    <div class="post-header border-box">
+                        
+                            <div class="avatar-box border-box">
+                                <img src="https://cdn.jsdelivr.net/gh/lintian31/blog-image/blog-image/aaa.png">
+                            </div>
+                        
+                        <div class="info-box">
+                            <div class="author border-box">
+                                <span class="name">Flow</span>
+                                
+                            </div>
+                            <div class="meta-info border-box">
+                                
+
+<div class="post-meta-info-container border-box post">
+    <div class="post-meta-info border-box">
+        
+
+        
+            <span class="meta-info-item post-create-date">
+                <i class="icon fa-solid fa-calendar-plus"></i>&nbsp;
+                <span class="datetime">2026-03-21</span>
+            </span>
+
+            <span class="meta-info-item post-update-date">
+                <i class="icon fa-solid fa-file-pen"></i>&nbsp;
+                <span class="datetime" data-updated="Mon Apr 06 2026 19:48:47 GMT+0800">2026-04-06</span>
+            </span>
+        
+
+        
+
+        
+            <span class="post-tag meta-info-item border-box">
+                <ul class="post-tag-ul">
+                    
+                            <li class="tag-item"><span class="tag-separator"><i class="icon fas fa-hashtag"></i></span><a href="/tags/agent/">agent</a></li>
+                        
+                    
+                            <li class="tag-item"><span class="tag-separator"><i class="icon fas fa-hashtag"></i></span><a href="/tags/AI/">AI</a></li>
+                        
+                    
+                </ul>
+            </span>
+        
+
+        
+        
+        
+        
+            <span class="meta-info-item post-pv">
+                <i class="icon fas fa-eye"></i>&nbsp;<span id="busuanzi_value_page_pv"></span>
+            </span>
+        
+    </div>
+
+    
+</div>
+
+                            </div>
+                        </div>
+                    </div>
+                
+
+                <div class="post-content keep-markdown-body">
+                    
+
+                    <p><strong>我agent基础不是很扎实，但是想把这个项目了解深一些，所以不知道要怎么记录比较好，断断续续记录中。</strong></p>
+<p>项目地址：<a class="link"   target="_blank" rel="noopener" href="https://github.com/bytedance/deer-flow" >https://github.com/bytedance/deer-flow<i class="fas fa-external-link-alt"></i></a></p>
+<p>刷到一个agent项目推荐，其中符合harness agent概念，涉及沙箱、web search、subagent这些要素，于是希望深入源码探索</p>
+<p>一般学习步骤直接用code agent给我拆解项目结构，然后再去“抄”一遍具体的代码。最近意识到自己的学习摄入率降低，没有笔记输出，坏习惯出现，为了及时矫正，开了一个新博客做记录，还不确定会写到什么程度，也许只是一些很浅的内容，但是有记录总比没有好。</p>
+<h4 id="带着问题学习"><a href="#带着问题学习" class="headerlink" title="带着问题学习"></a>带着问题学习</h4><p>其实这个项目里面有一个CLAUDE.md文件把这个项目结构解释的很清楚，以下是我对学习一个agent项目一开始会想到的问题：</p>
+<ul>
+<li>subagent和主agent是用到什么胶水粘合起来的</li>
+<li>驾驭工程的部分体现在哪里</li>
+<li>沙箱部分是怎么实现，接入的</li>
+<li>项目中对于一些安全隐患怎么管控的</li>
+<li>整体项目prompt有什么引导思路</li>
+<li>skill，tool这些手脚和思想是怎么和“大脑”结合的</li>
+<li>memory是怎么控制的</li>
+<li>。。。</li>
+</ul>
+<p>这些问题只是一些浅薄的认知，如果要说带着什么问题思考，直接让AI给列一个清单是我想到最完善的办法</p>
+<h4 id="harness-agent"><a href="#harness-agent" class="headerlink" title="harness agent"></a>harness agent</h4><p>一边看代码一边思考，回过头发现自己对于这个概念还没有一个很清晰明确的认知，现在学习新东西真的很浮躁。。互联网刷到一个新名词就觉得自己会了，并且阅读文章容易没有耐心，这样不行。这里描述一下这个驾驭工程究竟是什么：</p>
+<blockquote>
+<p><strong>Agent &#x3D; Model（马）+ Harness（马具）</strong></p>
+</blockquote>
+<p><strong>触发 Harness 诞生的痛点</strong>：</p>
+<ul>
+<li><strong>长期运行</strong>：Agent 需要运行 3 小时而不是 3 分钟，如何保持状态？</li>
+<li><strong>工具风险</strong>：Agent 调用 API 修改数据库、发邮件、改代码，如何防误操作？</li>
+<li><strong>不可中断</strong>：模型陷入循环或偏离目标时，如何强制停止或回退？</li>
+<li><strong>审计需求</strong>：企业需要知道 AI 每一步做了什么，为什么这样做。</li>
+</ul>
+<p>我理解现在基模智力已经到了一定程度，我们想要让agent去实现更复杂，更有上下文的任务，在过往的实践中如果不给Agent加上合适的“马具”，那可控性会降低很多，往往烧了很多token最后也没有实现想要的结果</p>
+<p>而deerflow这个项目有完整的sandbox、skill、mcp、subagent、memory等机制，这些就是马具了，并且他是一个Agent“底座”的定位，各部分都已经定义好，交互有完善的机制，我可以不改变整个框架，加上一些自定义的prompt，tool，subagent，去让这个Agent成为某个领域的专家</p>
+<h4 id="config配置"><a href="#config配置" class="headerlink" title="config配置"></a>config配置</h4><p>其实这个项目涉及到什么组件（暂且这么叫）从config目录就能看的很清楚，每个可配置项（agent、tool、memory、skills、sandbox等）都有单独列出来，这个config目录主要是定义每个配置类，比如TitleConfig，然后就有get_title_config，set_title_config之类的方法</p>
+<img     src="https://cdn.jsdelivr.net/gh/lintian31/blog-image/blog-image/20260322000115.png"   style="zoom:50%;" >
+
+<p>最后汇总是在app_config这里，后面创建modelinstance的时候用这个即可</p>
+<p><img   src="https://cdn.jsdelivr.net/gh/lintian31/blog-image/blog-image/20260322001012.png" ></p>
+<h4 id="创建model-instance"><a href="#创建model-instance" class="headerlink" title="创建model instance"></a>创建model instance</h4><p>代码在这里，特点是config驱动，并且对于不同的厂商的thinking模式有做兼容，除此之外，也指出tracing模式的兼容</p>
+<p><img   src="https://cdn.jsdelivr.net/gh/lintian31/blog-image/blog-image/20260322002135.png" ></p>
+<h4 id="Sandbox"><a href="#Sandbox" class="headerlink" title="Sandbox"></a>Sandbox</h4><p>这个项目提供了两张沙箱选择，LocalSandbox和AioSandbox，AioSandbox本身是一个项目了</p>
+<ul>
+<li><code>LocalSandboxProvider</code> - 单例本地文件系统执行，带路径映射在本地</li>
+<li><code>AioSandboxProvider</code>（<code>packages/harness/deerflow/community/</code>） - 基于 Docker 的隔离执行，使用这个的时候会起一个容器服务，因为不在本地真实环境，还会有backend的调用</li>
+</ul>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line">➜  aio_sandbox git:(main) ✗ tree .</span><br><span class="line">.</span><br><span class="line">├── __init__.py</span><br><span class="line">├── aio_sandbox.py 接口实现</span><br><span class="line">├── aio_sandbox_provider.py provider管理生命周期</span><br><span class="line">├── backend.py</span><br><span class="line">├── local_backend.py</span><br><span class="line">├── remote_backend.py</span><br><span class="line">└── sandbox_info.py</span><br></pre></td></tr></table></figure>
+
+<p>无论是选择哪一种，都有一样的结构，除了核心功能的实现，还有一个provider管理生命周期</p>
+<p>以localsandbox为例，核心功能实现主要是实现命令执行、ls、读文件、写文件等基础功能，provide里面主要是通过acquire、get、release管理一个sandbox的生命周期</p>
+<p>然后读sandbox部分相关的代码，会发现<code>sandbox_id</code>和 <code>thread_id</code>这两个变量，工具里拿沙箱时，是用 thread_id 去 provider.acquire(thread_id)，返回的才是 sandbox_id，并写进 state[“sandbox”]。</p>
+<p>Localsandbox采用的是路径映射方法</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line">🔍 路径映射规则</span><br><span class="line"> 虚拟路径 (DeerFlow 中)     实际物理路径 </span><br><span class="line">━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</span><br><span class="line"> /mnt/user-data/workspace   backend/.deer-flow/threads/&#123;thread_id&#125;/user-data/workspace/</span><br><span class="line"> /mnt/user-data/uploads     backend/.deer-flow/threads/&#123;thread_id&#125;/user-data/uploads/</span><br><span class="line"> /mnt/user-data/outputs     backend/.deer-flow/threads/&#123;thread_id&#125;/user-data/outputs/</span><br><span class="line"> /mnt/skills                skills/ (项目根目录)</span><br></pre></td></tr></table></figure>
+
+<p>根据不同的thread_id隔离每次的工作区</p>
+<blockquote>
+<p>在LocalSandbox，sandbox_id固定为local，按thread_id区分的是不同的thread_data路径</p>
+<p>在AioSandbox，对有 thread_id 的请求：用 thread_id 算出一个确定性的 sandbox_id（provider实现）</p>
+</blockquote>
+<p>在AioSandbox里面也实现了双层并发控制：threading.Lock 保护 dict；fcntl.flock 文件锁防 多进程 抢建，还有warm pool机制，释放后不会立刻关闭容器，不用每次用sandbox都要启动一次container，使用对于一个sandbox，有release后放到warmpool等待后续在此调用的方法，也可以彻底destroy，会有一个idle_check去检查一个在warm pool的容器是否空闲太长时间，如果是，再停止容器，除此之外，容器数量超过上限也会停止一些容器</p>
+<h4 id="skills"><a href="#skills" class="headerlink" title="skills"></a>skills</h4><p>看到skill解析这里，可以看到经过一系列的读取，parser处理，返回的是如下的数据结构</p>
+<p><img   src="https://cdn.jsdelivr.net/gh/lintian31/blog-image/blog-image/20260322162047.png" ></p>
+<p>整体skill的加载读下来是好理解的，后面agent运行过程中skill的加载就是调用一个load_skills()方法</p>
+<p><img   src="https://cdn.jsdelivr.net/gh/lintian31/blog-image/blog-image/20260322162537.png" ></p>
+<p>具体的应用比如在提示词构造的时候先调用load_skills读取目前有的skill信息，再format写入到整体prompt里面告知大脑当前有什么skill</p>
+<p><img   src="https://cdn.jsdelivr.net/gh/lintian31/blog-image/blog-image/20260322162650.png" ></p>
+<h4 id="MCP"><a href="#MCP" class="headerlink" title="MCP"></a>MCP</h4><p>client.py — 把扩展配置变成 MCP 客户端参数</p>
+<p>tools.py — 真正拉起 MCP 并导出 LangChain 工具，提供get_mcp_tools()方法后面被调用获取mcp里面的tool</p>
+<p>oauth.py — HTTP&#x2F;SSE 上的 OAuth：拿 token、缓存、刷新、注入，是比较灵活的</p>
+<p>cache.py — 进程内缓存 MCP 工具列表 + 配置变更失效，这个项目引入了chache机制，避免重复加载远程mcp tool</p>
+<h4 id="subagent"><a href="#subagent" class="headerlink" title="subagent"></a>subagent</h4><p>首先是在builtins里面给了两个示例subagent，general-purpose_agent和bash_agent</p>
+<p>对于一个subagent，设计了这些字段，除此之外在总的config.yaml文件会读取出SubagentAppConfig，然后在这里做结合</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><span class="line">name: Unique identifier for the subagent.</span><br><span class="line">description: When Claude should delegate to this subagent.</span><br><span class="line">system_prompt: The system prompt that guides the subagent&#x27;s behavior.</span><br><span class="line">tools: Optional list of tool names to allow. If None, inherits all tools.</span><br><span class="line">disallowed_tools: Optional list of tool names to deny.</span><br><span class="line">model: Model to use - &#x27;inherit&#x27; uses parent&#x27;s model.</span><br><span class="line">max_turns: Maximum number of agent turns before stopping.</span><br><span class="line">timeout_seconds: Maximum execution time in seconds (default: 900 = 15 minutes).</span><br></pre></td></tr></table></figure>
+
+<h4 id="Memory"><a href="#Memory" class="headerlink" title="Memory"></a>Memory</h4><p>开启记忆功能是要在config里面选择配置</p>
+<figure class="highlight yaml"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line"><span class="attr">memory:</span></span><br><span class="line">  <span class="attr">enabled:</span> <span class="literal">true</span></span><br><span class="line">  <span class="attr">storage_path:</span> <span class="string">memory.json</span></span><br><span class="line">  <span class="attr">debounce_seconds:</span> <span class="number">30</span></span><br><span class="line">  <span class="attr">model_name:</span> <span class="string">minimax-m2.7</span></span><br><span class="line">  <span class="attr">max_facts:</span> <span class="number">100</span></span><br><span class="line">  <span class="attr">fact_confidence_threshold:</span> <span class="number">0.7</span></span><br><span class="line">  <span class="attr">injection_enabled:</span> <span class="literal">true</span></span><br><span class="line">  <span class="attr">max_injection_tokens:</span> <span class="number">2000</span></span><br></pre></td></tr></table></figure>
+
+<p>记录的记忆文件保存在 <code>backend/.deer-flow/memory.json</code>文件中，基本有三种格式</p>
+<figure class="highlight json"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br></pre></td><td class="code"><pre><span class="line"><span class="punctuation">&#123;</span></span><br><span class="line">  <span class="attr">&quot;user&quot;</span><span class="punctuation">:</span> <span class="punctuation">&#123;</span></span><br><span class="line">    <span class="attr">&quot;workContext&quot;</span><span class="punctuation">:</span> <span class="string">&quot;工作背景（职位/公司/项目）&quot;</span><span class="punctuation">,</span></span><br><span class="line">    <span class="attr">&quot;personalContext&quot;</span><span class="punctuation">:</span> <span class="string">&quot;个人背景（语言/偏好）&quot;</span><span class="punctuation">,</span></span><br><span class="line">    <span class="attr">&quot;topOfMind&quot;</span><span class="punctuation">:</span> <span class="string">&quot;当前关注的3-5个优先级事项&quot;</span></span><br><span class="line">  <span class="punctuation">&#125;</span><span class="punctuation">,</span></span><br><span class="line">  <span class="attr">&quot;history&quot;</span><span class="punctuation">:</span> <span class="punctuation">&#123;</span></span><br><span class="line">    <span class="attr">&quot;recentMonths&quot;</span><span class="punctuation">:</span> <span class="string">&quot;近1-3个月详细活动&quot;</span><span class="punctuation">,</span></span><br><span class="line">    <span class="attr">&quot;earlierContext&quot;</span><span class="punctuation">:</span> <span class="string">&quot;3-12个月历史模式&quot;</span><span class="punctuation">,</span></span><br><span class="line">    <span class="attr">&quot;longTermBackground&quot;</span><span class="punctuation">:</span> <span class="string">&quot;长期基础背景&quot;</span></span><br><span class="line">  <span class="punctuation">&#125;</span><span class="punctuation">,</span></span><br><span class="line">  <span class="attr">&quot;facts&quot;</span><span class="punctuation">:</span> <span class="punctuation">[</span></span><br><span class="line">    <span class="punctuation">&#123;</span><span class="attr">&quot;id&quot;</span><span class="punctuation">:</span> <span class="string">&quot;...&quot;</span><span class="punctuation">,</span> <span class="attr">&quot;content&quot;</span><span class="punctuation">:</span> <span class="string">&quot;...&quot;</span><span class="punctuation">,</span> <span class="attr">&quot;category&quot;</span><span class="punctuation">:</span> <span class="string">&quot;preference|knowledge|...&quot;</span><span class="punctuation">,</span> <span class="attr">&quot;confidence&quot;</span><span class="punctuation">:</span> <span class="number">0.9</span><span class="punctuation">&#125;</span></span><br><span class="line">  <span class="punctuation">]</span></span><br><span class="line"><span class="punctuation">&#125;</span></span><br></pre></td></tr></table></figure>
+
+<p>主要的memory实现在 <code>backend/packages/harness/deerflow/agents/memory</code></p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br></pre></td><td class="code"><pre><span class="line">.</span><br><span class="line">├── __init__.py</span><br><span class="line">├── __pycache__</span><br><span class="line">│   ├── __init__.cpython-312.pyc</span><br><span class="line">│   ├── prompt.cpython-312.pyc</span><br><span class="line">│   ├── queue.cpython-312.pyc</span><br><span class="line">│   ├── storage.cpython-312.pyc</span><br><span class="line">│   └── updater.cpython-312.pyc</span><br><span class="line">├── prompt.py</span><br><span class="line">├── queue.py</span><br><span class="line">├── storage.py</span><br><span class="line">└── updater.py</span><br></pre></td></tr></table></figure>
+
+<ol>
+<li><p>这个prompt.py顾名思义就是交给ai总结记忆时的提示词，里面规定了返回的要素，总结memory的思考逻辑，这块就不放出来了，可以自己去<a class="link"   target="_blank" rel="noopener" href="https://github.com/bytedance/deer-flow/blob/main/backend/packages/harness/deerflow/agents/memory/prompt.py%EF%BC%8C%E7%84%B6%E5%90%8E%E5%B0%B1%E6%98%AF%E5%AF%B9%E4%B8%80%E4%BA%9B%E6%8B%BF%E5%88%B0%E7%9A%84%E6%95%B0%E6%8D%AE%E8%BF%9B%E8%A1%8C%E6%A0%BC%E5%BC%8F%E5%8C%96%E5%A4%84%E7%90%86%EF%BC%8C%E9%81%BF%E5%85%8D%E6%8A%A5%E9%94%99" >https://github.com/bytedance/deer-flow/blob/main/backend/packages/harness/deerflow/agents/memory/prompt.py，然后就是对一些拿到的数据进行格式化处理，避免报错<i class="fas fa-external-link-alt"></i></a></p>
+</li>
+<li><p>接下来是storage.py，里面明确定义 MemoryStorage 抽象基类（三个方法：load、reload、save），还有一个FileMemoryStorage类实现基于文件的存储（包括load、load_from_file、save这些）+缓存机制</p>
+</li>
+</ol>
+<p>​	然后在create_empty_memory()方法，也可以知道空的记忆结构长什么样</p>
+  <figure class="highlight py"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">create_empty_memory</span>() -&gt; <span class="built_in">dict</span>[<span class="built_in">str</span>, <span class="type">Any</span>]:</span><br><span class="line">    <span class="string">&quot;&quot;&quot;Create an empty memory structure.&quot;&quot;&quot;</span></span><br><span class="line">    <span class="keyword">return</span> &#123;</span><br><span class="line">        <span class="string">&quot;version&quot;</span>: <span class="string">&quot;1.0&quot;</span>,</span><br><span class="line">        <span class="string">&quot;lastUpdated&quot;</span>: datetime.utcnow().isoformat() + <span class="string">&quot;Z&quot;</span>,</span><br><span class="line">        <span class="string">&quot;user&quot;</span>: &#123;</span><br><span class="line">            <span class="string">&quot;workContext&quot;</span>: &#123;<span class="string">&quot;summary&quot;</span>: <span class="string">&quot;&quot;</span>, <span class="string">&quot;updatedAt&quot;</span>: <span class="string">&quot;&quot;</span>&#125;,</span><br><span class="line">            <span class="string">&quot;personalContext&quot;</span>: &#123;<span class="string">&quot;summary&quot;</span>: <span class="string">&quot;&quot;</span>, <span class="string">&quot;updatedAt&quot;</span>: <span class="string">&quot;&quot;</span>&#125;,</span><br><span class="line">            <span class="string">&quot;topOfMind&quot;</span>: &#123;<span class="string">&quot;summary&quot;</span>: <span class="string">&quot;&quot;</span>, <span class="string">&quot;updatedAt&quot;</span>: <span class="string">&quot;&quot;</span>&#125;,</span><br><span class="line">        &#125;,</span><br><span class="line">        <span class="string">&quot;history&quot;</span>: &#123;</span><br><span class="line">            <span class="string">&quot;recentMonths&quot;</span>: &#123;<span class="string">&quot;summary&quot;</span>: <span class="string">&quot;&quot;</span>, <span class="string">&quot;updatedAt&quot;</span>: <span class="string">&quot;&quot;</span>&#125;,</span><br><span class="line">            <span class="string">&quot;earlierContext&quot;</span>: &#123;<span class="string">&quot;summary&quot;</span>: <span class="string">&quot;&quot;</span>, <span class="string">&quot;updatedAt&quot;</span>: <span class="string">&quot;&quot;</span>&#125;,</span><br><span class="line">            <span class="string">&quot;longTermBackground&quot;</span>: &#123;<span class="string">&quot;summary&quot;</span>: <span class="string">&quot;&quot;</span>, <span class="string">&quot;updatedAt&quot;</span>: <span class="string">&quot;&quot;</span>&#125;,</span><br><span class="line">        &#125;,</span><br><span class="line">        <span class="string">&quot;facts&quot;</span>: [],</span><br><span class="line">    &#125;</span><br></pre></td></tr></table></figure>
+
+<ol start="3">
+<li><p>queue.py，定义队列和防抖（Debounce）机制</p>
+<figure class="highlight py"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment"># 对话不会立即触发记忆更新</span></span><br><span class="line"><span class="comment"># 等待一段时间（可配置）后批量处理</span></span><br><span class="line"><span class="comment"># 避免频繁调用 LLM</span></span><br><span class="line">self._timer = threading.Timer(</span><br><span class="line">    config.debounce_seconds,</span><br><span class="line">    self._process_queue,</span><br><span class="line">)</span><br></pre></td></tr></table></figure></li>
+</ol>
+<p>​	两个主要的结构	</p>
+  <figure class="highlight py"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta">@dataclass</span></span><br><span class="line"><span class="keyword">class</span> <span class="title class_">ConversationContext</span>:</span><br><span class="line">    thread_id: <span class="built_in">str</span>          <span class="comment"># 对话唯一标识</span></span><br><span class="line">    messages: <span class="built_in">list</span>[<span class="type">Any</span>]     <span class="comment"># 消息列表</span></span><br><span class="line">    timestamp: datetime     <span class="comment"># 加入队列的时间</span></span><br><span class="line">    agent_name: <span class="built_in">str</span> | <span class="literal">None</span>  <span class="comment"># 哪个 agent 的对话（支持多 agent 隔离）</span></span><br><span class="line">    correction_detected: <span class="built_in">bool</span>      <span class="comment"># 是否检测到用户纠正</span></span><br><span class="line">    reinforcement_detected: <span class="built_in">bool</span>   <span class="comment"># 是否检测到用户肯定</span></span><br></pre></td></tr></table></figure>
+  <figure class="highlight py"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">class</span> <span class="title class_">MemoryUpdateQueue</span>:</span><br><span class="line">    <span class="keyword">def</span> <span class="title function_">__init__</span>(<span class="params">self</span>):</span><br><span class="line">        self._queue: <span class="built_in">list</span>[ConversationContext] = []  <span class="comment"># 待处理队列</span></span><br><span class="line">        self._lock = threading.Lock()                 <span class="comment"># 🔒 线程锁</span></span><br><span class="line">        self._timer: threading.Timer | <span class="literal">None</span> = <span class="literal">None</span>    <span class="comment"># ⏱️ 定时器</span></span><br><span class="line">        self._processing = <span class="literal">False</span>                      <span class="comment"># 是否正在处理中</span></span><br></pre></td></tr></table></figure>
+
+<p>queue保存未处理的队列，lock保护线程安全，timer计时器，防抖动的核心，延迟执行memory总计请求，processing作为一个旗杆防止重复处理</p>
+<p>然后在MemoryUpdateQueue类中有add方法更新队列</p>
+<figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">add</span>(<span class="params"></span></span><br><span class="line"><span class="params">        self,</span></span><br><span class="line"><span class="params">        thread_id: <span class="built_in">str</span>,</span></span><br><span class="line"><span class="params">        messages: <span class="built_in">list</span>[<span class="type">Any</span>],</span></span><br><span class="line"><span class="params">        agent_name: <span class="built_in">str</span> | <span class="literal">None</span> = <span class="literal">None</span>,</span></span><br><span class="line"><span class="params">        correction_detected: <span class="built_in">bool</span> = <span class="literal">False</span>,</span></span><br><span class="line"><span class="params">        reinforcement_detected: <span class="built_in">bool</span> = <span class="literal">False</span>,</span></span><br><span class="line"><span class="params">    </span>) </span><br></pre></td></tr></table></figure>
+
+<p>接下来是debounce核心，</p>
+<figure class="highlight py"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">_reset_timer</span>(<span class="params">self</span>) -&gt; <span class="literal">None</span>:</span><br><span class="line">    <span class="string">&quot;&quot;&quot;Reset the debounce timer.&quot;&quot;&quot;</span></span><br><span class="line">    config = get_memory_config()</span><br><span class="line"></span><br><span class="line">    <span class="comment"># Cancel existing timer if any</span></span><br><span class="line">    <span class="keyword">if</span> self._timer <span class="keyword">is</span> <span class="keyword">not</span> <span class="literal">None</span>:</span><br><span class="line">        self._timer.cancel()</span><br><span class="line"></span><br><span class="line">    <span class="comment"># Start new timer</span></span><br><span class="line">    self._timer = threading.Timer(</span><br><span class="line">        config.debounce_seconds,</span><br><span class="line">        self._process_queue,</span><br><span class="line">    )</span><br><span class="line">    self._timer.daemon = <span class="literal">True</span></span><br><span class="line">    self._timer.start()</span><br><span class="line"></span><br><span class="line">    logger.debug(<span class="string">&quot;Memory update timer set for %ss&quot;</span>, config.debounce_seconds)</span><br></pre></td></tr></table></figure>
+
+<p>这个示意图给出了很清晰</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line">用户发消息 ─┬─→ 启动 30 秒定时器</span><br><span class="line">           │</span><br><span class="line">用户又发消息 ─┴─→ 取消之前的定时器，重新启动 30 秒定时器</span><br><span class="line">           │</span><br><span class="line">           ...（只要用户持续发消息，定时器就一直被重置）</span><br><span class="line">           │</span><br><span class="line">30 秒无新消息 ──→ 定时器到期，执行 _process_queue()</span><br></pre></td></tr></table></figure>
+
+<p>最后是_process_queue()调用updater，对队列中的数据做处理</p>
+<figure class="highlight py"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">_process_queue</span>(<span class="params">self</span>) -&gt; <span class="literal">None</span>:</span><br><span class="line">    <span class="comment"># 避免循环导入（updater 里可能也会 import queue）</span></span><br><span class="line">    <span class="keyword">from</span> deerflow.agents.memory.updater <span class="keyword">import</span> MemoryUpdater</span><br><span class="line"></span><br><span class="line">    <span class="keyword">with</span> self._lock:</span><br><span class="line">        <span class="comment"># 双重检查：可能处理中来了新消息，需要重新定时</span></span><br><span class="line">        <span class="keyword">if</span> self._processing:</span><br><span class="line">            self._reset_timer()  <span class="comment"># 等当前处理完再说</span></span><br><span class="line">            <span class="keyword">return</span></span><br><span class="line">        </span><br><span class="line">        <span class="keyword">if</span> <span class="keyword">not</span> self._queue:</span><br><span class="line">            <span class="keyword">return</span>  <span class="comment"># 队列为空，无事可做</span></span><br><span class="line">        </span><br><span class="line">        self._processing = <span class="literal">True</span>  <span class="comment"># 🚩 标记处理中</span></span><br><span class="line">        contexts_to_process = self._queue.copy()  <span class="comment"># 复制一份</span></span><br><span class="line">        self._queue.clear()      <span class="comment"># 清空原队列</span></span><br><span class="line">        self._timer = <span class="literal">None</span>       <span class="comment"># 定时器已触发，清空</span></span><br><span class="line"></span><br><span class="line">    <span class="comment"># 🔓 锁外执行（避免阻塞其他线程）</span></span><br><span class="line">    <span class="keyword">try</span>:</span><br><span class="line">        updater = MemoryUpdater()</span><br><span class="line">        <span class="keyword">for</span> context <span class="keyword">in</span> contexts_to_process:</span><br><span class="line">            updater.update_memory(...)  <span class="comment"># 调用 LLM</span></span><br><span class="line">            time.sleep(<span class="number">0.5</span>)  <span class="comment"># 多个对话间稍微间隔，避免限流</span></span><br><span class="line">    <span class="keyword">finally</span>:</span><br><span class="line">        <span class="keyword">with</span> self._lock:</span><br><span class="line">            self._processing = <span class="literal">False</span>  <span class="comment"># 处理完成，重置标记</span></span><br></pre></td></tr></table></figure>
+
+<p>总体流程</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br></pre></td><td class="code"><pre><span class="line">                用户发消息</span><br><span class="line">                   │</span><br><span class="line">                   ▼</span><br><span class="line">           ┌───────────────┐</span><br><span class="line">           │   queue.add() │</span><br><span class="line">           └───────┬───────┘</span><br><span class="line">                   │</span><br><span class="line">       ┌───────────┼───────────┐</span><br><span class="line">       ▼           ▼           ▼</span><br><span class="line">  ┌────────┐  ┌─────────┐  ┌──────────┐</span><br><span class="line">  │ 加锁    │  │ 去重*   │  │ 重置定时器 │</span><br><span class="line">  └────┬───┘  └────┬────┘  └────┬─────┘</span><br><span class="line">       │           │            │</span><br><span class="line">       │           ▼            ▼</span><br><span class="line">       │    同 thread_id 覆盖   取消旧 Timer</span><br><span class="line">       │    合并 correction     启动新 Timer</span><br><span class="line">       │                         │</span><br><span class="line">       │           ◄─────────────┘</span><br><span class="line">       │    30 秒内无新消息</span><br><span class="line">       │           │</span><br><span class="line">       ▼           ▼</span><br><span class="line">┌────────────────────────┐</span><br><span class="line">│   Timer 到期触发        │</span><br><span class="line">│   _process_queue()     │</span><br><span class="line">└───────────┬────────────┘</span><br><span class="line">            │</span><br><span class="line">    ┌───────┴───────┐</span><br><span class="line">    ▼               ▼</span><br><span class="line">加锁复制队列      锁外处理</span><br><span class="line">clear _queue      LLM 分析</span><br><span class="line">    │               │</span><br><span class="line">    └───────┬───────┘</span><br><span class="line">            ▼</span><br><span class="line">       保存到 memory.json</span><br></pre></td></tr></table></figure>
+
+<ol start="4">
+<li><p>updater.py，核心组装prompt向ai发起请求的核心逻辑就在这里，还有对memory的crud</p>
+<p>还有一个特点是fact机制</p>
+<table>
+<thead>
+<tr>
+<th>置信度过滤</th>
+<th>低于 <code>fact_confidence_threshold</code>（默认 0.5）的 fact 会被丢弃</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>内容去重</td>
+<td>使用 <code>_fact_content_key()</code>（即 <code>casefold().strip()</code>）进行大小写不敏感比较</td>
+</tr>
+<tr>
+<td>数量限制</td>
+<td>超过 <code>max_facts</code> 时，按置信度排序保留高置信度的</td>
+</tr>
+<tr>
+<td>Correction 特殊处理</td>
+<td>保留 <code>sourceError</code> 字段，记录”之前错在哪”</td>
+</tr>
+</tbody></table>
+</li>
+</ol>
+<p>​	然后就是对messages、content的过滤，只拿想要的数据，还有格式处理，这些部分组成updater.py</p>
+<p>然后出发memory更新的是在 <code>backend/packages/harness/deerflow/agents/middlewares/memory_middleware.py</code>里面，这个项目有很多功能触发都靠middleware，后面再细讲</p>
+<p>这个memeor_middleware核心功能就是在 Agent 执行完成后，将对话内容加入内存更新队列</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line">after_agent() 钩子</span><br><span class="line">    ↓</span><br><span class="line">检查配置 &amp; 获取 thread_id</span><br><span class="line">    ↓</span><br><span class="line">过滤消息（只保留用户输入 + 最终 AI 回复）</span><br><span class="line">    ↓</span><br><span class="line">检测用户反馈信号（纠正/正向强化）</span><br><span class="line">    ↓</span><br><span class="line">加入内存队列（带防抖）</span><br></pre></td></tr></table></figure>
+
+<p>依然有对一些messages做过滤纠正，只保留两类消息：</p>
+<ul>
+<li>Human 消息：用户输入，同时会移除 <uploaded_files> 块（文件路径是会话级的，不应存入长期记忆 ）</li>
+<li>AI 消息：不包含 tool_calls 的消息（即最终回复，而非中间思考过程）</li>
+</ul>
+<p>最后也是加入queue去处理</p>
+<h4 id="Middleware"><a href="#Middleware" class="headerlink" title="Middleware"></a>Middleware</h4><h4 id="LeadAgent"><a href="#LeadAgent" class="headerlink" title="LeadAgent"></a>LeadAgent</h4><h4 id="安全过滤、错误处理"><a href="#安全过滤、错误处理" class="headerlink" title="安全过滤、错误处理"></a>安全过滤、错误处理</h4><h4 id="Claude-to-deerflow"><a href="#Claude-to-deerflow" class="headerlink" title="Claude-to-deerflow"></a>Claude-to-deerflow</h4>
+                </div>
+                
+
+                <div class="post-bottom-tags-and-share border-box">
+                    <div>
+                        
+                            <ul class="post-tags-box border-box">
+                                
+                                    <li class="tag-item border-box">
+                                        <i class="icon fas fa-hashtag"></i>&nbsp;<a href="/tags/agent/">agent</a>
+                                    </li>
+                                
+                                    <li class="tag-item border-box">
+                                        <i class="icon fas fa-hashtag"></i>&nbsp;<a href="/tags/AI/">AI</a>
+                                    </li>
+                                
+                            </ul>
+                        
+                    </div>
+                    <div>
+                        
+                    </div>
+                </div>
+
+                
+
+                
+                    <div class="post-nav border-box">
+                        
+                        
+                            <div class="next-post">
+                                <a class="next"
+                                   rel="next"
+                                   href="/2026/03/02/%E8%BF%91%E6%9C%9Fjava%E6%91%84%E5%85%A5%E8%AF%A6%E6%83%85/"
+                                   title="近期java摄入详情"
+                                >
+                                    <span class="title flex-center">
+                                        <span class="post-nav-title-item text-ellipsis">近期java摄入详情</span>
+                                        <span class="post-nav-item">下一篇</span>
+                                    </span>
+                                    <span class="right arrow-icon flex-center">
+                                        <i class="fas fa-chevron-right"></i>
+                                    </span>
+                                </a>
+                            </div>
+                        
+                    </div>
+                
+
+                
+                    
+
+
+    <div class="comments-container border-box">
+        <div id="comments-anchor" class="comment-area-title border-box">
+            <i class="fas fa-comments"></i>&nbsp;评论
+        </div>
+        <div class="comment-plugin-fail border-box">
+    <span class="fail-tip">评论插件加载失败</span>
+    <button class="reload keep-button">点击重新加载</button>
+</div>
+<div class="comment-plugin-loading flex-center border-box">
+    <i class="loading-icon fa-solid fa-spinner fa-spin"></i>
+    <span class="load-tip">正在加载评论插件</span>
+</div>
+<script data-pjax>
+  window.KeepCommentPlugin = {}
+  window.KeepCommentPlugin.hideLoading = () => {
+    const cplDom = document.querySelector('.comments-container .comment-plugin-loading')
+    cplDom.style.display = 'none'
+  }
+  window.KeepCommentPlugin.loadFailHandle = () => {
+    window.KeepCommentPlugin.hideLoading()
+    const cpfDom = document.querySelector('.comments-container .comment-plugin-fail')
+    cpfDom.style.display = 'flex'
+    cpfDom.querySelector('.reload').addEventListener('click', () => {
+      window.location.reload()
+    })
+  }
+</script>
+
+        
+            
+
+    <div class="valine-container">
+        <div id="vcomments"></div>
+        <script 
+                src="//cdn.jsdelivr.net/npm/valine@latest/dist/Valine.min.js"
+                async
+                onerror="window.KeepCommentPlugin.loadFailHandle()"
+        ></script>
+        <script 
+                async
+                onerror="window.KeepCommentPlugin.loadFailHandle()"
+        >
+          window.KeepCommentPlugin.initValine = () => {
+            const config = {
+              el: '#vcomments',
+              appId: 'E3FHp0QEVFhY7p13mQXePdYC-gzGzoHsz',
+              appKey: 'hJxnDaGeKNxkzn9GLQS6pJD4',
+              meta: ['nick', 'mail', 'link'],
+              avatar: 'wavatar',
+              enableQQ: true,
+              placeholder: '留下你的评论～',
+              lang: 'zh-CN'.toLowerCase()
+            }
+
+            if ('') {
+              config.serverURLs = ''
+            }
+
+            if (window?.Valine) {
+              new Valine(config)
+              window.KeepCommentPlugin.hideLoading()
+            } else {
+              setTimeout(() => {
+                window.KeepCommentPlugin.initValine()
+              }, 1000)
+            }
+          }
+
+          if ('false' === 'true') {
+            setTimeout(() => {
+              window.KeepCommentPlugin.initValine()
+            }, 1200)
+          } else {
+            window.addEventListener('DOMContentLoaded', window.KeepCommentPlugin.initValine)
+          }
+        </script>
+    </div>
+
+
+        
+    </div>
+
+
+
+
+
+                
+            </div>
+        </div>
+
+        
+            <div class="pc-post-toc right-toc">
+                <div class="post-toc-wrap border-box">
+    <div class="post-toc border-box">
+        <ol class="nav"><li class="nav-item nav-level-4"><a class="nav-link" href="#%E5%B8%A6%E7%9D%80%E9%97%AE%E9%A2%98%E5%AD%A6%E4%B9%A0"><span class="nav-number">1.</span> <span class="nav-text">带着问题学习</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#harness-agent"><span class="nav-number">2.</span> <span class="nav-text">harness agent</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#config%E9%85%8D%E7%BD%AE"><span class="nav-number">3.</span> <span class="nav-text">config配置</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E5%88%9B%E5%BB%BAmodel-instance"><span class="nav-number">4.</span> <span class="nav-text">创建model instance</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#Sandbox"><span class="nav-number">5.</span> <span class="nav-text">Sandbox</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#skills"><span class="nav-number">6.</span> <span class="nav-text">skills</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#MCP"><span class="nav-number">7.</span> <span class="nav-text">MCP</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#subagent"><span class="nav-number">8.</span> <span class="nav-text">subagent</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#Memory"><span class="nav-number">9.</span> <span class="nav-text">Memory</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#Middleware"><span class="nav-number">10.</span> <span class="nav-text">Middleware</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#LeadAgent"><span class="nav-number">11.</span> <span class="nav-text">LeadAgent</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E5%AE%89%E5%85%A8%E8%BF%87%E6%BB%A4%E3%80%81%E9%94%99%E8%AF%AF%E5%A4%84%E7%90%86"><span class="nav-number">12.</span> <span class="nav-text">安全过滤、错误处理</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#Claude-to-deerflow"><span class="nav-number">13.</span> <span class="nav-text">Claude-to-deerflow</span></a></li></ol>
+    </div>
+</div>
+
+            </div>
+        
+    </div>
+</div>
+
+
+                
+            </div>
+        </div>
+
+        <div class="page-main-content-bottom border-box">
+            
+<footer class="footer border-box">
+    <div class="border-box website-info-box default">
+        
+            <div class="copyright-info info-item default">
+                &copy;&nbsp;<span>2020</span>&nbsp;-&nbsp;2026
+                
+                    &nbsp;<i class="fas fa-heart icon-animate"></i>&nbsp;&nbsp;<a href="/">Flow</a>
+                
+            </div>
+
+            <div class="theme-info info-item default">
+                由&nbsp;<a target="_blank" href="https://hexo.io">Hexo</a>&nbsp;驱动&nbsp;&&nbsp;主题&nbsp;<a class="keep-version" target="_blank" href="https://github.com/XPoet/hexo-theme-keep">Keep</a>
+            </div>
+
+            
+
+            
+        
+
+        <div class="count-item info-item default">
+            
+
+            
+
+            
+        </div>
+    </div>
+</footer>
+
+        </div>
+    </div>
+
+    <!-- post tools -->
+    
+        <div class="post-tools right-toc">
+            <div class="post-tools-container border-box">
+    <ul class="tools-list border-box">
+        <!-- PC TOC show toggle -->
+        
+            <li class="tools-item flex-center toggle-show-toc">
+                <i class="fas fa-list"></i>
+            </li>
+        
+
+        <!-- PC go comment -->
+        
+            <li class="tools-item flex-center go-to-comments">
+                <i class="fas fa-comment"></i>
+                <span class="post-comments-count"></span>
+            </li>
+        
+
+        <!-- PC full screen -->
+        <li class="tools-item flex-center full-screen">
+            <i class="fa-solid fa-expand"></i>
+        </li>
+    </ul>
+</div>
+
+        </div>
+    
+
+    <!-- side tools -->
+    <div class="side-tools">
+        <div class="side-tools-container border-box ">
+    <ul class="side-tools-list side-tools-show-handle border-box">
+        <li class="tools-item tool-font-adjust-plus flex-center">
+            <i class="fas fa-search-plus"></i>
+        </li>
+
+        <li class="tools-item tool-font-adjust-minus flex-center">
+            <i class="fas fa-search-minus"></i>
+        </li>
+
+        <li class="tools-item tool-toggle-theme-mode flex-center">
+            <i class="fas fa-moon"></i>
+        </li>
+
+        <!-- rss -->
+        
+
+        <li class="tools-item tool-scroll-to-bottom flex-center">
+            <i class="fas fa-arrow-down"></i>
+        </li>
+    </ul>
+
+    <ul class="exposed-tools-list border-box">
+        
+            <li class="tools-item toggle-show-toc-tablet flex-center">
+                <i class="fas fa-list"></i>
+            </li>
+        
+
+        
+            <li class="tools-item go-to-comments-tablet flex-center">
+                <i class="fas fa-comment"></i>
+            </li>
+        
+
+        <li class="tools-item tool-toggle-show flex-center">
+            <i class="fas fa-cog fa-spin"></i>
+        </li>
+
+        <li class="tools-item tool-scroll-to-top flex-center show-arrow">
+            <i class="arrow fas fa-arrow-up"></i>
+            <span class="percent"></span>
+        </li>
+    </ul>
+</div>
+
+    </div>
+
+    <!-- image mask -->
+    <div class="zoom-in-image-mask">
+    <img class="zoom-in-image">
+</div>
+
+
+    <!-- local search -->
+    
+        <div class="search-pop-overlay">
+    <div class="popup search-popup">
+        <div class="search-header">
+          <span class="search-input-field-pre">
+            <i class="fas fa-keyboard"></i>
+          </span>
+            <div class="search-input-container">
+                <input autocomplete="off"
+                       autocorrect="off"
+                       autocapitalize="off"
+                       placeholder="搜索..."
+                       spellcheck="false"
+                       type="search"
+                       class="search-input"
+                >
+            </div>
+            <span class="close-popup-btn">
+                <i class="fas fa-times"></i>
+            </span>
+        </div>
+        <div id="search-result">
+            <div id="no-result">
+                <i class="fas fa-spinner fa-pulse fa-5x fa-fw"></i>
+            </div>
+        </div>
+    </div>
+</div>
+
+    
+
+    <!-- tablet toc -->
+    
+        <div class="tablet-post-toc-mask">
+            <div class="tablet-post-toc">
+                <div class="post-toc-wrap border-box">
+    <div class="post-toc border-box">
+        <ol class="nav"><li class="nav-item nav-level-4"><a class="nav-link" href="#%E5%B8%A6%E7%9D%80%E9%97%AE%E9%A2%98%E5%AD%A6%E4%B9%A0"><span class="nav-number">1.</span> <span class="nav-text">带着问题学习</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#harness-agent"><span class="nav-number">2.</span> <span class="nav-text">harness agent</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#config%E9%85%8D%E7%BD%AE"><span class="nav-number">3.</span> <span class="nav-text">config配置</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E5%88%9B%E5%BB%BAmodel-instance"><span class="nav-number">4.</span> <span class="nav-text">创建model instance</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#Sandbox"><span class="nav-number">5.</span> <span class="nav-text">Sandbox</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#skills"><span class="nav-number">6.</span> <span class="nav-text">skills</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#MCP"><span class="nav-number">7.</span> <span class="nav-text">MCP</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#subagent"><span class="nav-number">8.</span> <span class="nav-text">subagent</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#Memory"><span class="nav-number">9.</span> <span class="nav-text">Memory</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#Middleware"><span class="nav-number">10.</span> <span class="nav-text">Middleware</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#LeadAgent"><span class="nav-number">11.</span> <span class="nav-text">LeadAgent</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E5%AE%89%E5%85%A8%E8%BF%87%E6%BB%A4%E3%80%81%E9%94%99%E8%AF%AF%E5%A4%84%E7%90%86"><span class="nav-number">12.</span> <span class="nav-text">安全过滤、错误处理</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#Claude-to-deerflow"><span class="nav-number">13.</span> <span class="nav-text">Claude-to-deerflow</span></a></li></ol>
+    </div>
+</div>
+
+            </div>
+        </div>
+    
+</main>
+
+
+
+<!-- common -->
+
+<script src="/js/utils.js"></script>
+
+<script src="/js/header-shrink.js"></script>
+
+<script src="/js/back2top.js"></script>
+
+<script src="/js/toggle-theme.js"></script>
+
+<script src="/js/code-block.js"></script>
+
+<script src="/js/main.js"></script>
+
+<script src="/js/libs/anime.min.js"></script>
+
+
+<!-- local-search -->
+
+    
+<script src="/js/local-search.js"></script>
+
+
+
+<!-- lazyload -->
+
+
+<div class="">
+    
+        <!-- post-helper -->
+        
+<script src="/js/post/post-helper.js"></script>
+
+
+        <!-- toc -->
+        
+            
+<script src="/js/post/toc.js"></script>
+
+        
+
+        <!-- copyright-info -->
+        
+
+        <!-- share -->
+        
+    
+
+    <!-- categories page -->
+    
+
+    <!-- links page -->
+    
+
+    <!-- photos page -->
+    
+
+    <!-- tools page -->
+    
+</div>
+
+<!-- mermaid -->
+
+
+<!-- pjax -->
+
+
+
+</body>
+</html>
